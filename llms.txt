@@ -1,0 +1,17 @@
+# Conduct
+
+> Conduct is a public proposal for one private, contextual score that could help businesses recognize customers for more than what they spend. No Conduct score, network, alliance, benefit program, or certified implementation operates today.
+
+## Start here
+
+- [Conduct overview](https://conduct.is/): The plain-language explanation and interface examples.
+- [Common questions](https://conduct.is/questions): Answers about scoring, privacy, bias, portability, challenges, and current status.
+- [Privacy](https://conduct.is/privacy): What the public websites collect and do not collect.
+- [Accessibility](https://conduct.is/accessibility): Current accessibility work and remaining review.
+- [Open Conduct](https://openconduct.org/): The open standard, protections, decisions, evidence, and open questions.
+
+## Important limits
+
+- Conduct is a proposal, not a live customer-scoring service.
+- A Conduct Quotient is designed as a private score for a named context, not a public profile or universal judgment.
+- Ordinary service, prices, rights, complaints, refunds, accommodations, and safety must not depend on Conduct.

@@ -1,0 +1,2 @@
+/open https://openconduct.org/ 301
+/open/* https://openconduct.org/:splat 301
