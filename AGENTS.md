@@ -185,6 +185,9 @@ Talon.One is one example of a possible incentive-orchestration partner category.
 
 ## 6. Editorial Voice
 
+> **For any copy change on conduct.is, read [EDITORIAL.md](EDITORIAL.md) first.**
+> It carries the consumer-site rules: who is reading, the aspirational-hero and literal-body structure, headline length, banned constructions, point of view, vocabulary, the no-live-brand-names rule, and worked before-and-after examples. It wins on this site if it disagrees with the summary below.
+
 The sites inherit Brent's writing voice. Write as if explaining the idea aloud to an intelligent colleague.
 
 **The voice is:** Direct. Thoughtful. Conversational. Precise. Curious. Confident without being prescriptive. Smart without sounding academic or smug. Human, never hype-driven.
@@ -413,6 +416,7 @@ Do not describe the mailbox as a live support desk or promise response times.
 
 ## See Also
 
+- [EDITORIAL.md](EDITORIAL.md) — Copy rules for conduct.is: audience, structure, headlines, banned constructions, vocabulary
 - [PITFALLS.md](PITFALLS.md) — 41 specific anti-patterns organized by category
 - [.agents/skills/qa-audit/SKILL.md](.agents/skills/qa-audit/SKILL.md) — Mandatory QA verification skill (7-step audit)
 - [README.md](README.md) — Technical operation guide
