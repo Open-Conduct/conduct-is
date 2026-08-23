@@ -42,7 +42,8 @@ This is the single most common failure on this site.
 
 ## 4. Headlines
 
-- **Seven to twelve words.** The type is set very large. Twelve words fills a viewport.
+- **Aim for four to seven words. Twelve is the hard ceiling, not the target.** The type is set very large, and a short line lands. If a headline reaches ten words, it is usually a sentence that belongs in the paragraph below it.
+- **Write like a marketer, not a specification.** Short, clear, practical, with a little aspiration behind it. "What do you think?" beats "Send us the question you still have." A headline is a door, not a summary.
 - **One idea per headline.** Not two clauses joined by "and."
 - **Affirmative.** Say what is true, not what is absent. "X does not do Y" almost always has a better positive form.
 - **No metaphor below the hero.** See §3.
@@ -58,6 +59,8 @@ This is the single most common failure on this site.
 | A score is not proof that someone is a good person. | A score shows a pattern, and a person is more than a pattern. |
 
 A skimmer reads the second half and remembers the negative. On a site whose whole job is to make someone want the next sentence, that is the wrong half to leave them with. State the limit in the paragraph instead, once, in plain words.
+
+**One exception: privacy and accessibility disclosures.** On those pages the absence *is* the assurance, and a reader is scanning for it. "Nothing here collects a score," "No sale or targeted advertising," and "No accounts or conduct records" are the reader's reward for opening the page, not a deflation. Lead with the negative there and nowhere else.
 
 **Do not talk down to the reader.** A headline that explains something obvious, or that justifies a choice nobody questioned, wastes the two screens you get. "People have to answer that, which is why the whole thing is published while it can still change" tells a reader something they already assumed.
 
