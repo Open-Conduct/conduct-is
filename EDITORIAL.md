@@ -49,6 +49,18 @@ This is the single most common failure on this site.
 - **Say what the section contains.** A section headed THE OPPORTUNITY must state an opportunity, not describe the problem.
 - **Never describe the webpage.** "Four screens make this easier to understand" is about the layout. Write about the idea.
 
+**The split headline is banned.** A positive clause followed by a negative one, joined by a comma, a period, or "not":
+
+| Banned | Write instead |
+|---|---|
+| Two kinds of evidence. Neither can hide the other. | Two kinds of evidence, and both have to hold up. |
+| These are just websites. Nothing here scores anyone. | These websites explain the idea. Nothing here collects a score. |
+| A score is not proof that someone is a good person. | A score shows a pattern, and a person is more than a pattern. |
+
+A skimmer reads the second half and remembers the negative. On a site whose whole job is to make someone want the next sentence, that is the wrong half to leave them with. State the limit in the paragraph instead, once, in plain words.
+
+**Do not talk down to the reader.** A headline that explains something obvious, or that justifies a choice nobody questioned, wastes the two screens you get. "People have to answer that, which is why the whole thing is published while it can still change" tells a reader something they already assumed.
+
 ---
 
 ## 5. Sentences
@@ -146,6 +158,8 @@ Honesty is not the same as hedging. State a limit once, in plain words, and move
 | One contribution can make one point well. | Send one thing. Make it the part you would argue with. | A truism became an instruction. |
 | This project does not operate a score-dispute desk. | Please keep these to yourself. | A denial became a request from a person. |
 | What must remain true | Six things that cannot bend. | A fragment became a sentence with a number in it. |
+| The idea is ready to examine. The system is not built yet. | The idea is ready. Come help us build it right. | Split headline became an invitation. |
+| One bad afternoon is not a person. | Context belongs with every hard day. | Negation became the actual principle. |
 
 ---
 
@@ -154,13 +168,15 @@ Honesty is not the same as hedging. State a limit once, in plain words, and move
 1. Read every headline in order, alone. Do they tell the story?
 2. Is any headline over twelve words?
 3. Is there a metaphor anywhere below the hero?
-4. Does every section headline describe what that section actually contains?
-5. Is the reader the subject throughout?
-6. Any banned construction from §5?
-7. Any live brand name?
-8. Read it aloud. Would Brent say it this way?
-9. Does a stranger, scrolling once, understand what this is?
+4. **Does any headline end on a negative?** If a headline's second half denies something, rewrite it.
+5. Does every section headline describe what that section actually contains?
+6. Is the reader the subject throughout?
+7. Any banned construction from §5?
+8. Any live brand name?
+9. **Does any line explain something the reader already knew?** Cut it.
+10. Read it aloud. Would Brent say it this way?
+11. Does a stranger, scrolling once, understand what this is?
 
 ---
 
-*Last updated: 2026-08-22*
+*Last updated: 2026-08-23*
