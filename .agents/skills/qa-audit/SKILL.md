@@ -139,6 +139,21 @@ Consult https://specification.website/ for the following categories relevant to 
 
 ---
 
+### Step 8: Consumer Claim Versus Governing Rule
+
+**This check exists because the failure has occurred.** conduct.is states protections in plain language for a reader who will never open the specification. That reader is entitled to assume the plain-language version is backed by a rule.
+
+On 23 August 2026 this site stated "Managers never see individual answers" as present fact, while the standards site described the same protection as a requirement no live system had yet satisfied. Separately, the "a person answers, never a machine" limit had no counterpart in any governing document until one was written.
+
+**For every protection stated on conduct.is, verify:**
+
+1. A corresponding rule exists in the openconduct normative specification, and in the working specification inside the public record.
+2. The consumer wording does not assert as achieved what the standard states as required. "Managers never see" and "the standard requires that managers never see" are different claims, and only the second one is true today.
+
+**Report any protection promised to consumers that no governing document requires.** That is the most damaging class of error on this site, because the reader has no way to detect it.
+
+---
+
 ## 3. Cross-Site Sync Check (when applicable)
 
 If the change could affect both sites:
